@@ -22,7 +22,7 @@ woodpecker_agent_max_workflows: 2
 
 ### Autoscaler
 # renovate: datasource=docker depName=woodpeckerci/autoscaler versioning=docker
-woodpecker_autoscaler_version: next@sha256:e89f1d6fec1a827abf68d925682a99b53b01db895ce87e134718aa0f945245b6
+woodpecker_autoscaler_version: next@sha256:d9e2d7f3d231b87ae4e221abba18099142b8d0c79611109162f16bd2ea206457
 woodpecker_autoscaler_server_url: http://woodpecker-server:8000
 woodpecker_autoscaler_server_token: '{{ vault_woodpecker_api_token }}'
 woodpecker_autoscaler_min_agents: 0
